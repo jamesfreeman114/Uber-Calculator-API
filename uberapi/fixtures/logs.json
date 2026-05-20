@@ -1,0 +1,152 @@
+[
+    {
+        "model": "uberapi.log",
+        "pk": 1,
+        "fields": {
+            "user": 1,
+            "fare": "42.50",
+            "promotions": "10.00",
+            "tips": "6.75",
+            "mileage": "85.20",
+            "gas_price": "3.45",
+            "mpg": "28.00",
+            "hours": "4.50",
+            "rides": 12
+        }
+    },
+    {
+        "model": "uberapi.log",
+        "pk": 2,
+        "fields": {
+            "user": 1,
+            "fare": "67.80",
+            "promotions": "15.00",
+            "tips": "11.25",
+            "mileage": "134.60",
+            "gas_price": "3.60",
+            "mpg": "30.00",
+            "hours": "7.00",
+            "rides": 19
+        }
+    },
+    {
+        "model": "uberapi.log",
+        "pk": 3,
+        "fields": {
+            "user": 2,
+            "fare": "55.00",
+            "promotions": "0.00",
+            "tips": "9.00",
+            "mileage": "110.00",
+            "gas_price": "3.75",
+            "mpg": "32.00",
+            "hours": "5.50",
+            "rides": 15
+        }
+    },
+    {
+        "model": "uberapi.log",
+        "pk": 4,
+        "fields": {
+            "user": 2,
+            "fare": "89.40",
+            "promotions": "20.00",
+            "tips": "14.50",
+            "mileage": "178.90",
+            "gas_price": "3.80",
+            "mpg": "31.00",
+            "hours": "9.00",
+            "rides": 26
+        }
+    },
+    {
+        "model": "uberapi.log",
+        "pk": 5,
+        "fields": {
+            "user": 3,
+            "fare": "28.90",
+            "promotions": "5.00",
+            "tips": "3.50",
+            "mileage": "52.30",
+            "gas_price": "3.50",
+            "mpg": "28.00",
+            "hours": "2.50",
+            "rides": 7
+        }
+    },
+    {
+        "model": "uberapi.log",
+        "pk": 6,
+        "fields": {
+            "user": 3,
+            "fare": "71.20",
+            "promotions": "12.00",
+            "tips": "10.00",
+            "mileage": "142.50",
+            "gas_price": "3.65",
+            "mpg": "29.00",
+            "hours": "7.50",
+            "rides": 21
+        }
+    },
+    {
+        "model": "uberapi.log",
+        "pk": 7,
+        "fields": {
+            "user": 4,
+            "fare": "33.20",
+            "promotions": "8.00",
+            "tips": "4.00",
+            "mileage": "64.50",
+            "gas_price": "3.55",
+            "mpg": "32.00",
+            "hours": "3.00",
+            "rides": 9
+        }
+    },
+    {
+        "model": "uberapi.log",
+        "pk": 8,
+        "fields": {
+            "user": 5,
+            "fare": "95.60",
+            "promotions": "18.00",
+            "tips": "13.75",
+            "mileage": "190.30",
+            "gas_price": "3.90",
+            "mpg": "27.00",
+            "hours": "9.50",
+            "rides": 28
+        }
+    },
+    {
+        "model": "uberapi.log",
+        "pk": 9,
+        "fields": {
+            "user": 6,
+            "fare": "48.75",
+            "promotions": "6.00",
+            "tips": "7.50",
+            "mileage": "96.80",
+            "gas_price": "3.70",
+            "mpg": "33.00",
+            "hours": "5.00",
+            "rides": 14
+        }
+    },
+    {
+        "model": "uberapi.log",
+        "pk": 10,
+        "fields": {
+            "user": 6,
+            "fare": "61.30",
+            "promotions": "10.00",
+            "tips": "8.25",
+            "mileage": "122.40",
+            "gas_price": "3.85",
+            "mpg": "30.00",
+            "hours": "6.50",
+            "rides": 17
+        }
+    }
+]

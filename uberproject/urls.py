@@ -6,9 +6,11 @@ from uberapi.views import (
     register_user,
     login_user,
     get_current_user,
+    LogView
     )
 
 router = routers.DefaultRouter(trailing_slash=False)
+router.register(r'logs', LogView, 'log')
 
 urlpatterns = [
     path('', include(router.urls)),
